@@ -1,0 +1,51 @@
+# AI Spam Message Detector
+
+## Introduction
+This project is an AI-based spam message detection system. It identifies whether a message is spam or legitimate using machine learning.
+
+## Dataset
+UCI SMS Spam Collection Dataset.
+
+The dataset contains 5,574 labelled SMS messages.
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- Seaborn
+- Gradio
+- SQLite
+
+## Machine Learning Models
+1. Multinomial Naive Bayes
+2. Logistic Regression
+3. Decision Tree
+4. Random Forest
+5. Support Vector Machine
+
+## Main Functionalities
+- Single message detection
+- Batch CSV detection
+- Spam probability and confidence
+- Suspicious word and URL analysis
+- User signup and login
+- User detection history
+- Clear history
+- Model comparison
+- Performance evaluation
+
+## How to Run
+1. Open Google Colab.
+2. Upload the project notebook.
+3. Run all cells in order.
+4. Open the Gradio application link.
+5. Create an account and start detecting messages.
+
+## Dataset Source
+UCI SMS Spam Collection:
+https://archive.ics.uci.edu/dataset/228/sms+spam+collection
+
+## Note
+The system provides advisory predictions. It does not guarantee that a message is safe.
