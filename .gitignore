@@ -1,0 +1,22 @@
+# Python files
+__pycache__/
+*.pyc
+
+# Private credentials
+.env
+*.key
+*.pem
+
+# Database files (user information)
+*.db
+*.sqlite3
+
+# Dataset files
+spam.zip
+
+# Temporary files
+.DS_Store
+.ipynb_checkpoints/
+
+# Model backup files
+*.bak
